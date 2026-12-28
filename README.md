@@ -24,3 +24,66 @@
 
 </div>
 
+⚡ WHO AM I?
+
+        self.interests = [
+            "Data Analytics",
+            "Business Intelligence",
+            "Data Visualization",
+            "Exploratory Data Analysis",
+            "Data-Driven Decision Making"
+        ]
+
+        self.tools = {
+            "querying": ["SQL", "MySQL"],
+            "visualization": ["Power BI"],
+            "programming": ["Python"],
+            "cloud_analytics": ["Google BigQuery"],
+            "other_tools": ["Git", "GitHub", "VS Code"]
+        }
+
+        self.mindset = "Learn. Analyze. Visualize. Improve."
+        self.current_goal = "Turning data into actionable insights."
+
+me = DataAnalyst()
+
+I'm an aspiring Data Analyst passionate about exploring datasets, discovering meaningful patterns, and transforming raw information into actionable insights.
+
+I enjoy working with SQL, MySQL, Power BI, and Python to understand data, solve analytical problems, and develop data-driven solutions.
+
+📊 Exploring datasets to uncover trends, patterns, and insights.
+
+🗄️ Practicing SQL and MySQL for database querying and data analysis.
+
+📈 Building interactive dashboards and reports using Power BI.
+
+🐍 Learning Python for data analysis and automation.
+
+☁️ Exploring Google BigQuery and cloud-based analytics.
+
+🎯 Continuously improving my analytical thinking and problem-solving skills.
+
+My philosophy: Don't just collect data. Understand it, analyze it, and turn it into insights.
+
+🛠️ MY DATA ANALYTICS TOOLKIT
+
+<div align="center">
+
+Querying & Database Management
+
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
+
+Data Analysis & Programming
+
+<img src="https://skillicons.dev/icons?i=python" alt="Python"/>
+
+Business Intelligence & Visualization
+
+<img src="https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Google%20BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
+
+Development & Productivity Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development Tools"/>
+
+</div>
